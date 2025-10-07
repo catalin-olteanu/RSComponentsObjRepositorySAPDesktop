@@ -1,0 +1,16 @@
+﻿{
+  "Name": "PO Date",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "LJA1D1ROUEGyMx3ujbh4Kg",
+  "Reference": "4SKUAodOREupFn91SuqyNg/LJA1D1ROUEGyMx3ujbh4Kg",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/abCM151QSk22ZFydj7ZI-Q",
+  "Created": "2025-08-21T13:44:07.5194411Z",
+  "Updated": "2025-08-21T13:44:07.5194411Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

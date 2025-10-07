@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Sales Office",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "dOo2UY9Jk0aOLJgLleDP9Q",
+  "Reference": "4SKUAodOREupFn91SuqyNg/dOo2UY9Jk0aOLJgLleDP9Q",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/5Foy2V84hE-Mmzt7UnecZQ",
+  "Created": "2025-08-22T17:11:15.924008Z",
+  "Updated": "2025-08-22T17:11:23.8275153Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

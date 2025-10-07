@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Create Account Order: Overview",
+  "Type": "Screen",
+  "Id": "abCM151QSk22ZFydj7ZI-Q",
+  "Reference": "4SKUAodOREupFn91SuqyNg/abCM151QSk22ZFydj7ZI-Q",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/09rYf_V-REqsl_JHLZXTmw",
+  "Created": "2025-08-21T13:44:07.4852433Z",
+  "Updated": "2025-08-21T13:44:07.4852433Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

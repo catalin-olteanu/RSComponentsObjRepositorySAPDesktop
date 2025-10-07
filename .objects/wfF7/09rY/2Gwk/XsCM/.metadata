@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Texts",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "XsCMZO-VzkiDt_sh8GVzKw",
+  "Reference": "4SKUAodOREupFn91SuqyNg/XsCMZO-VzkiDt_sh8GVzKw",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:28:43.298647Z",
+  "Updated": "2025-08-23T19:29:48.6621377Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

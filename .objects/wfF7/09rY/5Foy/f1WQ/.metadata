@@ -1,0 +1,16 @@
+﻿{
+  "Name": "First Row",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "f1WQhKLlTEKO3_uAe19vyQ",
+  "Reference": "4SKUAodOREupFn91SuqyNg/f1WQhKLlTEKO3_uAe19vyQ",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/5Foy2V84hE-Mmzt7UnecZQ",
+  "Created": "2025-08-22T17:04:29.9105379Z",
+  "Updated": "2025-08-22T17:05:50.7299199Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nXgvmu5bs0CIODcIy1S-KQ" Reference="4SKUAodOREupFn91SuqyNg/0bMvK0z310OtzpeF8N4TIg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="115, 32, 286, 20" ElementType="InputBox" FullSelectorArgument="&lt;sap idx='6' /&gt;" Guid="79ab6eab-8780-4964-8754-f322ea9c8b96" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#*' title='Find' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d93145ae616c26e15e654a4132fe0764.png" xmlns="">0Krlx6X4tEk6ScFw4yqf8QQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

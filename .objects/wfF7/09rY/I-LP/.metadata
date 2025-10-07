@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Sap Initial Screen",
+  "Type": "Screen",
+  "Id": "I-LPw6_jqkaqjzAH88eBVg",
+  "Reference": "4SKUAodOREupFn91SuqyNg/I-LPw6_jqkaqjzAH88eBVg",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/09rYf_V-REqsl_JHLZXTmw",
+  "Created": "2025-08-23T17:57:48.6327575Z",
+  "Updated": "2025-08-23T17:57:54.0208117Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

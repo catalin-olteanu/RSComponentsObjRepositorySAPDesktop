@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Additional data A",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "-5aXfPHC_U61FhdzHMCYTg",
+  "Reference": "4SKUAodOREupFn91SuqyNg/-5aXfPHC_U61FhdzHMCYTg",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:57:55.3052206Z",
+  "Updated": "2025-08-23T19:58:26.0318113Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Media Code",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "aJajszK6WEyyr5_NYjA29A",
+  "Reference": "4SKUAodOREupFn91SuqyNg/aJajszK6WEyyr5_NYjA29A",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:59:27.9451Z",
+  "Updated": "2025-08-23T20:01:05.2769355Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

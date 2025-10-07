@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Messages required",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "y-6IZHY_1kKOkVFoI0XGCA",
+  "Reference": "4SKUAodOREupFn91SuqyNg/y-6IZHY_1kKOkVFoI0XGCA",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T20:07:14.7189603Z",
+  "Updated": "2025-08-23T20:07:54.8894579Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

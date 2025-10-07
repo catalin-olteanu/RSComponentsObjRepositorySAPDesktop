@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="54W0Lz42Vk-mnFLGj3HiLw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="213, 259, 160, 20" ElementType="InputBox" FullSelectorArgument="&lt;sap text='Media code' type='GuiLabel' /&gt;&lt;nav up='1' /&gt;&lt;sap idx='2' /&gt;" Guid="3de38e95-0a11-49ec-855b-9d1936ec2e9c" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Account Order: Header Data' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4ec4eb4e8157738022b82fbd949ee18f.png" xmlns="">000l3iPzzbUeE57cD_FV1Gw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

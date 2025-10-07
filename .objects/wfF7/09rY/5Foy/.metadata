@@ -1,0 +1,15 @@
+﻿{
+  "Name": "SAP",
+  "Type": "Screen",
+  "Id": "5Foy2V84hE-Mmzt7UnecZQ",
+  "Reference": "4SKUAodOREupFn91SuqyNg/5Foy2V84hE-Mmzt7UnecZQ",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/09rYf_V-REqsl_JHLZXTmw",
+  "Created": "2025-08-22T15:36:42.4720016Z",
+  "Updated": "2025-08-22T15:36:53.8606062Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

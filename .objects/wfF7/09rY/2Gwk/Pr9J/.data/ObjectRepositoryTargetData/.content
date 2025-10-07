@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2UWKsscM10qrv3VwKNu1WA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="213, 281, 146, 20" ElementType="InputBox" FullSelectorArgument="&lt;sap text='Customer Cost Centre' type='GuiLabel' /&gt;&lt;nav up='1' /&gt;&lt;sap tooltip='Customer Cost Centre' /&gt;" Guid="a1399d8c-d50c-4ee7-9d30-5304b214075c" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Account Order: Header Data' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d21b09e67e403a793079a1b697270ceb.png" xmlns="">0pUVn0lxiwku6FQN_FI320Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

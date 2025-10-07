@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Customer Cost Center",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Pr9JikWrWE-RRIhKvOv0IA",
+  "Reference": "4SKUAodOREupFn91SuqyNg/Pr9JikWrWE-RRIhKvOv0IA",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T20:01:21.0428456Z",
+  "Updated": "2025-08-23T20:02:16.1420737Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

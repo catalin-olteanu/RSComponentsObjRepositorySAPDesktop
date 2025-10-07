@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Create Account Order: Header Data",
+  "Type": "Screen",
+  "Id": "2Gwk6XcLHUGURUZTFXUAEA",
+  "Reference": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/09rYf_V-REqsl_JHLZXTmw",
+  "Created": "2025-08-23T19:28:25.3962916Z",
+  "Updated": "2025-08-23T19:28:34.5008279Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OlWaHCZ_sk2vI7G3q7ysZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1153b049-112b-4817-9bd9-0e7b5c2dea55" DesignTimeRectangle="0, 594, 418, 22" FullSelectorArgument="&lt;wnd idx='17' /&gt;" Guid="b20fceb1-1f16-4fea-a3d0-39c6dbe6bc78" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#*' title='Restrict Value Range (1)   * Entries found' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b93a50b3ef048d95ab48df73a2e8943e.png" xmlns="">0TMlIcE4Cj0eRqNnI9u-tWw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

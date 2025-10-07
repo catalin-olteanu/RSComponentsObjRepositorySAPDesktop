@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Next Text",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "THjrEZ346E6xzp4fn-fikw",
+  "Reference": "4SKUAodOREupFn91SuqyNg/THjrEZ346E6xzp4fn-fikw",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:34:06.8776461Z",
+  "Updated": "2025-08-23T19:34:58.032558Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

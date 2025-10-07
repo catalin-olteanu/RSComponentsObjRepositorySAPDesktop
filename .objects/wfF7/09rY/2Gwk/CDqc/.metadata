@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Message Despatch Method",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "CDqcfRklxUS1xKLe-yEWGA",
+  "Reference": "4SKUAodOREupFn91SuqyNg/CDqcfRklxUS1xKLe-yEWGA",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T20:07:02.9076656Z",
+  "Updated": "2025-08-23T20:07:02.9076656Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

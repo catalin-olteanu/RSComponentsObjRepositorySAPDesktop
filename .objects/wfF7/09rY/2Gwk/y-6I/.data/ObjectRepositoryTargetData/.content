@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EZNb-7_uyUuQG7VUGDZvOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="213, 523, 20, 20" ElementType="InputBox" FullSelectorArgument="&lt;sap text='Messages required' type='GuiLabel' /&gt;&lt;nav up='1' /&gt;&lt;sap tooltip='Messages required' type='GuiCTextField' /&gt;" Guid="d9dc863f-7e1a-4856-a6e7-0a73e4f7a2e2" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Account Order: Header Data' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a9f723453808a26b81f06a2368af9a17.png" xmlns="">0G8wtTDaamEOkzSrPFGRdkw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

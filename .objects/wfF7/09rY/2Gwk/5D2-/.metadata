@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Prev Text",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "5D2-HA9uh0-NnPuSw4DWnA",
+  "Reference": "4SKUAodOREupFn91SuqyNg/5D2-HA9uh0-NnPuSw4DWnA",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:45:20.8255604Z",
+  "Updated": "2025-08-23T19:46:06.9715225Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

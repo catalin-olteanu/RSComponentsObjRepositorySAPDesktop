@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Status",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "ZXAZwy8eBkalrdKrQ-76vw",
+  "Reference": "4SKUAodOREupFn91SuqyNg/ZXAZwy8eBkalrdKrQ-76vw",
+  "ParentRef": "4SKUAodOREupFn91SuqyNg/2Gwk6XcLHUGURUZTFXUAEA",
+  "Created": "2025-08-23T19:57:09.2097305Z",
+  "Updated": "2025-08-23T19:57:41.2572512Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
